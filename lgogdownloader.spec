@@ -1,6 +1,6 @@
 Name:		lgogdownloader
-Version:	3.18
-Release:	5
+Version:	3.19
+Release:	1
 Summary:	GOG.com download client
 Group:          Games/Internet
 License:	WTFPL
