@@ -22,6 +22,9 @@ BuildRequires:	pkgconfig(libcurl)
 BuildRequires:	pkgconfig(tinyxml2)
 BuildRequires:  pkgconfig(tidy)
 BuildRequires:	pkgconfig(zlib)
+# Boost.Iostreams 1.93's CMake config requires BZip2 and links -llzma.
+BuildRequires:	pkgconfig(bzip2)
+BuildRequires:	pkgconfig(liblzma)
 BuildRequires:	boost-devel
 BuildRequires:	rhash-devel
 BuildRequires:	pkgconfig(Qt6WebEngineCore)
